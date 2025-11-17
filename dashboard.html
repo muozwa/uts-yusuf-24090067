@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - UTS Web Programming</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="split-container">
+        <!-- Side Kiri - Menu -->
+        <div class="side-menu">
+            <ul class="menu">
+                <li class="menu-item active">
+                    <i>📊</i> Dashboard
+                </li>
+                <li class="menu-item" onclick="goToProducts()">
+                    <i>📦</i> Data Produk
+                </li>
+                <li class="menu-item">
+                    <i>📈</i> Analisis
+                </li>
+                <li class="menu-item">
+                    <i>⚙️</i> Pengaturan
+                </li>
+                <li class="menu-item" onclick="logout()">
+                    <i>🚪</i> Logout
+                </li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <div class="dashboard-header">
+                <h1>Dashboard</h1>
+                <p>Selamat datang di sistem manajemen kami</p>
+            </div>
+
+            <div class="summary-cards">
+                <div class="card">
+                    <h3>Total Produk</h3>
+                    <div class="number" id="totalProducts">120</div>
+                    <p>Produk tersedia</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Total Sales</h3>
+                    <div class="number" id="totalSales">85</div>
+                    <p>Item terjual</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Total Revenue</h3>
+                    <div class="number revenue" id="totalRevenue">Rp 12.500.000</div>
+                    <p>Pendapatan total</p>
+                </div>
+            </div>
+
+            <div class="dashboard-actions">
+                <button class="btn-primary" onclick="goToProducts()">
+                    Lihat Data Produk
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

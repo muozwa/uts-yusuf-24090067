@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Produk - UTS Web Programming</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="split-container">
+        <!-- Side Kiri - Menu -->
+        <div class="side-menu">
+            <ul class="menu">
+                <li class="menu-item" onclick="goToDashboard()">
+                    <i>📊</i> Dashboard
+                </li>
+                <li class="menu-item active">
+                    <i>📦</i> Data Produk
+                </li>
+                <li class="menu-item">
+                    <i>📈</i> Analisis
+                </li>
+                <li class="menu-item">
+                    <i>⚙️</i> Pengaturan
+                </li>
+                <li class="menu-item" onclick="logout()">
+                    <i>🚪</i> Logout
+                </li>
+            </ul>
+        </div>
+
+        <!-- Side Kanan - Content -->
+        <div class="main-content">
+            <div class="products-header">
+                <h1>List Data Product</h1>
+                <p>Kelola data produk Anda dengan mudah</p>
+            </div>
+
+            <div class="table-container">
+                <table class="products-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Produk</th>
+                            <th>Harga</th>
+                            <th>Stok</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productsTableBody">
+                        <!-- Data akan diisi oleh JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="products-actions">
+                <button class="btn-secondary" onclick="goToDashboard()">
+                    Kembali ke Dashboard
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
